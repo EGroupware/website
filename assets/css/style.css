@@ -360,6 +360,27 @@ strong { color: var(--text); font-weight: 650; }
 .nav-sub__icon--line { display: inline-flex; color: var(--text-muted); }
 .nav-sub__icon--line svg { width: 17px; height: 17px; }
 .nav-sub a:hover .nav-sub__icon--line { color: var(--primary); }
+/* Darkmode: einige App-Symbole sind sehr dunkel (z. B. Zeiterfassung, Ressourcen, Admin).
+   Wie auf den Modulkacheln stehen sie deshalb auf einem kleinen hellen Feld. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nav-sub__icon {
+    width: 22px; height: 22px; padding: 3px; box-sizing: border-box;
+    background: #fff; border-radius: 5px;
+  }
+  :root:not([data-theme="light"]) .nav-sub__icon--line { justify-content: center; align-items: center; color: #4b5563; }
+  :root:not([data-theme="light"]) .nav-sub__icon--line svg { width: 15px; height: 15px; }
+}
+:root[data-theme="dark"] .nav-sub__icon {
+  width: 22px; height: 22px; padding: 3px; box-sizing: border-box;
+  background: #fff; border-radius: 5px;
+}
+:root[data-theme="dark"] .nav-sub__icon--line { justify-content: center; align-items: center; color: #4b5563; }
+:root[data-theme="dark"] .nav-sub__icon--line svg { width: 15px; height: 15px; }
+/* Hover auf hellem Feld: dunkles EGroupware-Blau statt des hellen Darkmode-Blaus */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nav-sub a:hover .nav-sub__icon--line { color: #0b5fa5; }
+}
+:root[data-theme="dark"] .nav-sub a:hover .nav-sub__icon--line { color: #0b5fa5; }
 .nav-sub a:hover { background: var(--bg-soft); color: var(--text); }
 .nav-sub a[aria-current="page"] { color: var(--primary); font-weight: 650; }
 
