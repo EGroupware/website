@@ -2804,3 +2804,14 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 /* Symbol aus nav-icons.svg links neben der Kartenueberschrift (z. B. Anbindung auf der Cloud-Seite) */
 .card--icon h3 { display: flex; align-items: center; gap: .6rem; }
 .card--icon .card-h-icon { flex: none; width: 1.35rem; height: 1.35rem; color: var(--primary); }
+
+/* -- Tabelle mit Plus vor der ersten Spalte ---- */
+/* Gruenes Plus im Stil der Haekchen (.check-list), z. B. Zusatzbausteine auf der Cloud-Seite */
+.table--plus tbody td:first-child { white-space: nowrap; }
+.table--plus tbody td:first-child::before {
+  content: ""; display: inline-block; vertical-align: -.3em; margin-right: .6rem;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-500) 18%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b8f84' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
+  background-size: 12px; background-position: center; background-repeat: no-repeat;
+}
