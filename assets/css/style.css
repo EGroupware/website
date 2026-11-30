@@ -2819,3 +2819,7 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 /* -- Bild ohne Schatten ---- */
 /* Grafik mit eigenem weissem Hintergrund: kein Schatten, keine runden Ecken (z. B. Zitat-Grafik KI-Seite) */
 .shot.shot--plain img { filter: none; box-shadow: none; border-radius: 0; }
+
+/* -- Zitat ohne Hintergrund ---- */
+/* Nur gruene Leiste links, kein grauer Kasten (z. B. Zitat neben Bild auf der KI-Seite) */
+.quote.quote--plain { background: transparent; }
