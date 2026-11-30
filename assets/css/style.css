@@ -2828,3 +2828,21 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 /* Logo oder kleine Grafik ueber einem Abschnitt, nicht ueber die volle Textbreite */
 .post__figure--small { max-width: 16rem; }
 .post__figure figcaption { margin-top: .5rem; font-size: var(--fs-xs); color: var(--text-muted); }
+
+/* -- Screenshot im Notebook-Rahmen ---- */
+/* Bildschirmrand um den Screenshot, darunter die Notebook-Unterseite (z. B. Titelbild im Beitrag) */
+.post__figure--monitor { max-width: 36rem; margin-inline: auto; padding-inline: 5%; }
+.post__figure--monitor .post__image {
+  border: clamp(6px, 1.1vw, 10px) solid #1f2733; border-bottom-width: clamp(8px, 1.5vw, 14px);
+  border-radius: 12px 12px 2px 2px;
+}
+.post__figure--monitor::after {
+  content: ""; display: block; width: 112%; margin-left: -6%; height: clamp(.7rem, 1.6vw, 1rem);
+  background:
+    linear-gradient(#9aa3af, #9aa3af) center top / 16% 35% no-repeat,
+    linear-gradient(#d5dae1, #a7afba);
+  border-radius: 0 0 14px 14px / 0 0 100% 100%;
+  box-shadow: 0 10px 22px rgba(11, 49, 81, .18);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .post__figure--monitor .post__image { border-color: #3d4a5c; } }
+:root[data-theme="dark"] .post__figure--monitor .post__image { border-color: #3d4a5c; }
