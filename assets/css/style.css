@@ -2450,6 +2450,8 @@ main section[id] { scroll-margin-top: calc(var(--header-h, 72px) + 1rem); }
 
 /* Wichtiger Hinweis im Kopfbereich (Warnfarbe statt NEU-Gruen) */
 .card-new--warn { background: var(--st-warn-bg); border-left-color: var(--st-warn-bar); max-width: 46rem; }
+/* Gelber Hinweis in voller Inhaltsbreite, z. B. unter Tabellen und Infokaesten */
+.card-new--full { max-width: none; }
 
 /* Haekchenliste ohne Raster: Text, Links und Hervorhebungen fliessen in einer
    Zeile weiter, statt einzeln in die schmale Haekchen-Spalte zu rutschen. */
