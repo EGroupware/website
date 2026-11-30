@@ -2815,3 +2815,7 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b8f84' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
   background-size: 12px; background-position: center; background-repeat: no-repeat;
 }
+
+/* -- Bild ohne Schatten ---- */
+/* Grafik mit eigenem weissem Hintergrund: kein Schatten, keine runden Ecken (z. B. Zitat-Grafik KI-Seite) */
+.shot.shot--plain img { filter: none; box-shadow: none; border-radius: 0; }
