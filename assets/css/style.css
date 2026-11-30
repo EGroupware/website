@@ -2815,3 +2815,12 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b8f84' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
   background-size: 12px; background-position: center; background-repeat: no-repeat;
 }
+
+/* -- Highlight mit Bild daneben ---- */
+/* Box mit Text links (schmaler), Bild frei rechts daneben und groesser (z. B. KI-Seite) */
+.app-highlight-split {
+  display: grid; gap: clamp(1.5rem, 3vw, 2.5rem); align-items: center;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.25fr);
+}
+.app-highlight-split > .shot { margin: 0; }
+@media (max-width: 900px) { .app-highlight-split { grid-template-columns: 1fr; } }
