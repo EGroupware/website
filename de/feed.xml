@@ -7,6 +7,13 @@
     <description>Neues aus Entwicklung, Veranstaltungen und Presse: Releases, Anwenderberichte und Webinare rund um EGroupware.</description>
     <language>de</language>
     <item>
+      <title>EGroupware News Dezember</title>
+      <link>https://www.egroupware.org/de/allgemein/news-dezember-2026</link>
+      <guid isPermaLink="true">https://www.egroupware.org/de/allgemein/news-dezember-2026</guid>
+      <pubDate>2026-11-30 09:00:00 +0100</pubDate>
+      <description>In den letzten Wochen ist bei uns viel passiert – Relaunch der Website, Umstieg auf Stalwart in der Cloud, OSBA-Wahlen und Sicherheits-Management.</description>
+    </item>
+    <item>
       <title>PHP2Shell und unsere Maßnahmen</title>
       <link>https://www.egroupware.org/de/allgemein/php2shell-und-unsere-massnahmen</link>
       <guid isPermaLink="true">https://www.egroupware.org/de/allgemein/php2shell-und-unsere-massnahmen</guid>

@@ -2823,3 +2823,8 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 /* -- Zitat ohne Hintergrund ---- */
 /* Nur gruene Leiste links, kein grauer Kasten (z. B. Zitat neben Bild auf der KI-Seite) */
 .quote.quote--plain { background: transparent; }
+
+/* -- Kleines Bild im Beitrag ---- */
+/* Logo oder kleine Grafik ueber einem Abschnitt, nicht ueber die volle Textbreite */
+.post__figure--small { max-width: 16rem; }
+.post__figure figcaption { margin-top: .5rem; font-size: var(--fs-xs); color: var(--text-muted); }
