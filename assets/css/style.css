@@ -2789,3 +2789,18 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 .table-neu tr > :last-child {
   background: var(--st-note-bg); box-shadow: inset 4px 0 0 var(--st-note-bar); color: var(--text);
 }
+
+/* -- Karten mit Haekchen vor der Ueberschrift ---- */
+/* Gruenes Haekchen wie in .check-list, links neben der Kartenueberschrift (z. B. Cloud-Leistungen) */
+.card--check h3 { display: flex; align-items: flex-start; gap: .6rem; }
+.card--check h3::before {
+  content: ""; flex: none; width: 20px; height: 20px; border-radius: 50%; margin-top: .15em;
+  background: color-mix(in srgb, var(--accent-500) 18%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b8f84' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-size: 13px; background-position: center; background-repeat: no-repeat;
+}
+
+/* -- Karten mit Symbol vor der Ueberschrift ---- */
+/* Symbol aus nav-icons.svg links neben der Kartenueberschrift (z. B. Anbindung auf der Cloud-Seite) */
+.card--icon h3 { display: flex; align-items: center; gap: .6rem; }
+.card--icon .card-h-icon { flex: none; width: 1.35rem; height: 1.35rem; color: var(--primary); }
