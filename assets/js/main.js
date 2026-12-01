@@ -474,3 +474,14 @@
   });
   d.body.appendChild(btn);
 })(window, document);
+
+/* Newsletter-Anmeldung auf der News-Seite: Link mit #newsletter oeffnet das Formular direkt */
+(function (d) {
+  function openSignup() {
+    if (location.hash !== '#newsletter') { return; }
+    var el = d.getElementById('newsletter');
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  }
+  if (d.readyState === 'loading') { d.addEventListener('DOMContentLoaded', openSignup); } else { openSignup(); }
+  window.addEventListener('hashchange', openSignup);
+})(document);

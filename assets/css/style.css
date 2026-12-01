@@ -2871,3 +2871,9 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .post__figure--monitor .post__image { border-color: #3d4a5c; } }
 :root[data-theme="dark"] .post__figure--monitor .post__image { border-color: #3d4a5c; }
+
+/* -- Newsletter-Knopf in Newsletter-Beitraegen ---- */
+/* Brotkrumen links, Knopf "Newsletter abonnieren" rechts oben in derselben Zeile */
+.post__top { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1rem; flex-wrap: wrap; }
+.post__top .crumbs { margin: 0; }
+.post__top .btn::after { content: "+"; font-weight: 700; margin-left: .45rem; }
