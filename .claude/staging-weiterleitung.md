@@ -1,6 +1,7 @@
 # Staging: Besucher ohne Anmeldung auf die Live-Seite weiterleiten
 
-Status: **offen** – Wunsch von Eva vom 01.12.2026, umzusetzen auf dem Server (nginx, Ralf).
+Status: **behoben** – umgesetzt auf dem Server am 01.12.2026 (nginx, docker.egroupware.org),
+live getestet.
 
 ## Ziel
 
@@ -56,3 +57,13 @@ location / {
 - **Ziel:** `302` (vorübergehend) auf die deutsche Startseite. Alternative: auf
   https://www.egroupware.org/ weiterleiten, dann greift die Sprachweiche (DE/EN).
 - Den Pfad zur vorhandenen Passwortdatei eintragen; keine Zugangsdaten in dieses Repository.
+
+## Umsetzung (01.12.2026)
+
+Live wie oben beschrieben, mit einer Abweichung: in `/anmelden` löst ein nacktes `return`
+(`return 302 /de/;`) im selben `location`-Block `auth_basic` aus – nginx prüft `return` in der
+rewrite-Phase, `auth_basic` erst danach in der access-Phase, das Passwortfenster käme also nie.
+Per Test-Container empirisch bestätigt. Stattdessen liefert `/anmelden` nach erfolgreichem Login
+per `try_files` eine kleine statische Seite mit Meta-Refresh auf `/` aus (Cookie wird dabei per
+`add_header` gesetzt). `/hooks/*` und `/pole` sind von der Weiterleitung ausgenommen und bleiben
+wie bisher erreichbar. Ziel ist https://www.egroupware.org/de/.
