@@ -249,7 +249,8 @@ oben im `<main>` der Seiten.
   Badge ändern – der farbige Punkt folgt automatisch:
   `st-badge--ok` IN BETRIEB / OPERATIONAL · `st-badge--warn` EINGESCHRÄNKT / DEGRADED
   oder WARTUNG / MAINTENANCE · `st-badge--err` STÖRUNG / OUTAGE.
-  Dazu das „Stand“-Datum anpassen.
+  Kein „Stand“-Datum beim aktuellen Status (gilt immer „jetzt“); Datum und Uhrzeit stehen nur
+  in den einzelnen Meldungen.
 - **Neue Meldung:** als erstes `<article class="incident incident--stoerung">`
   (oder `incident--wartung`) in das `<details>` des aktuellen Jahres, Zähler
   „n Meldungen“ / „n reports“ erhöhen. Neues Jahr: neues `<details class="status-year" open>`
