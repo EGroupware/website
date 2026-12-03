@@ -128,7 +128,7 @@
            st-badge--ok      IN BETRIEB / OPERATIONAL
            st-badge--warn    EINGESCHRAENKT / DEGRADED   bzw. WARTUNG / MAINTENANCE
            st-badge--err     STOERUNG / OUTAGE
-         und das "Stand"-Datum anpassen.
+         Kein Datum beim aktuellen Status: Er gilt immer "jetzt". Datum und Uhrzeit nur in den Meldungen.
        - Neue Meldung: als erstes <article> in die <details> des aktuellen Jahres setzen
          (neues Jahr: neues <details class="status-year" open> oben einfuegen, beim Vorjahr "open" entfernen,
          Zaehler in .status-year__count anpassen).
@@ -155,7 +155,6 @@
         <div class="status-board">
           <div class="status-board__head">
             <h2 id="status-aktuell">Current status</h2>
-            <span class="status-board__stand">As of: 1 Dec 2026</span>
           </div>
           <ul class="status-board__list" aria-labelledby="status-aktuell">
               <li data-service="cloud"><span class="status-board__svc">EGroupware Cloud</span><span class="st-badge st-badge--ok">OPERATIONAL</span></li>
