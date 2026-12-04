@@ -121,6 +121,18 @@ Header, Menü und Footer stehen **in jeder Seite einzeln** (kein Include). Eine
 - Eine bestehende Seite als Vorlage nehmen, damit Header, Footer und Kopfdaten stimmen.
 - Sitemap neu erzeugen (siehe „Sitemap“ unten) und, wenn sinnvoll, im Menü und Footer verlinken.
 
+## RSS-Feed der News
+
+`de/feed.xml` und `en/feed.xml` werden nicht von Hand gepflegt, sondern aus den Beitragskarten
+der News-Seite (`de/blog.html`, `en/blog.html`) erzeugt: die 30 neuesten, in derselben
+Reihenfolge wie dort. `python3 .claude/tools/feed.py` im Repo-Hauptordner (unter Windows
+`python`); `--check` prüft nur.
+
+**Ausführen, sobald** auf der News-Seite eine Karte dazukommt, wegfällt oder sich Titel, Datum,
+Kurztext oder Bild ändern – im selben Commit. Alle Seiten verweisen im `<head>` auf den Feed ihrer
+Sprache (`<link rel="alternate" type="application/rss+xml" …>`, vor der Favicon-Zeile); neue
+Seiten übernehmen das aus der Vorlage.
+
 ## Sitemap
 
 `sitemap.xml` wird nicht von Hand gepflegt, sondern aus den Seiten erzeugt:
