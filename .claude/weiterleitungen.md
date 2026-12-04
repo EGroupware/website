@@ -287,3 +287,5 @@ Alte WPML-Übersetzungen (ES, IT, FR, teils DE) und leere Beiträge, die unter `
 |---|---|---|---|---|---|
 | `/de/caldav-synchronisierer` | `/de/erweiterungen` | Seite in „Erweiterungen“ umbenannt (Wunsch Eva) | 04.12.2026 | – | offen |
 | `/en/caldav-synchronizer` | `/en/extensions` | Page renamed to “Extensions” | 04.12.2026 | – | offen |
+| `/de/community-edition-vs-epl` | `/de/community-edition-vs-pro` | „EPL“ heißt jetzt „PRO“ (Wunsch Eva) | 04.12.2026 | – | offen |
+| `/en/community-edition-vs-epl` | `/en/community-edition-vs-pro` | “EPL” renamed to “PRO” | 04.12.2026 | – | offen |

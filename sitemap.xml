@@ -265,14 +265,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.egroupware.org/de/community-edition-vs-epl</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/community-edition-vs-epl"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/community-edition-vs-epl"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/community-edition-vs-epl"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.egroupware.org/de/download</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/download"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/download"/>
@@ -1969,14 +1961,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.egroupware.org/en/community-edition-vs-epl</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/community-edition-vs-epl"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/community-edition-vs-epl"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/community-edition-vs-epl"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.egroupware.org/en/download</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/download"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/download"/>
@@ -3437,6 +3421,22 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/erweiterungen"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/extensions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/extensions"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.egroupware.org/de/community-edition-vs-pro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/community-edition-vs-pro"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/community-edition-vs-pro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/community-edition-vs-pro"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.egroupware.org/en/community-edition-vs-pro</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/community-edition-vs-pro"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/community-edition-vs-pro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/community-edition-vs-pro"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
