@@ -433,14 +433,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.egroupware.org/de/caldav-synchronisierer</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/caldav-synchronisierer"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/caldav-synchronizer"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/caldav-synchronizer"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.egroupware.org/de/bildungseinrichtungen</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/bildungseinrichtungen"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/education"/>
@@ -2145,14 +2137,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.egroupware.org/en/caldav-synchronizer</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/caldav-synchronisierer"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/caldav-synchronizer"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/caldav-synchronizer"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.egroupware.org/en/education</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/bildungseinrichtungen"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/education"/>
@@ -3439,5 +3423,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/general/news-december-2026"/>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.egroupware.org/de/erweiterungen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/erweiterungen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/extensions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/extensions"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.egroupware.org/en/extensions</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.egroupware.org/de/erweiterungen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.egroupware.org/en/extensions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.egroupware.org/en/extensions"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

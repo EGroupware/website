@@ -280,3 +280,10 @@ Alte WPML-Übersetzungen (ES, IT, FR, teils DE) und leere Beiträge, die unter `
 | `/en/webinars/taller-de-configuracion-de-placetel-consejos-y-trucos-2` | `/en/webinars/placetel-configuration-workshop` | Fremdsprachig/leer im englischen Bereich | 10.11.2026 | – | eingerichtet am 19.11.2026 |
 | `/en/webinars/telefonintegration-in-egroupware-cti-integration-am-beispiel-von-placetel-2` | `/en/webinars/telephone-integration-in-egroupware-cti-integration-using-placetel` | Fremdsprachig/leer im englischen Bereich | 10.11.2026 | – | eingerichtet am 19.11.2026 |
 | `/en/webinars/webinaire-smallpart-avec-examens-2` | `/en/webinars/smallpart-webinar-with-exams` | Fremdsprachig/leer im englischen Bereich | 10.11.2026 | – | eingerichtet am 19.11.2026 |
+
+## Seiten umbenannt
+
+| Alte Adresse | Neue Adresse | Grund | Seit | Übergang | Status |
+|---|---|---|---|---|---|
+| `/de/caldav-synchronisierer` | `/de/erweiterungen` | Seite in „Erweiterungen“ umbenannt (Wunsch Eva) | 04.12.2026 | – | offen |
+| `/en/caldav-synchronizer` | `/en/extensions` | Page renamed to “Extensions” | 04.12.2026 | – | offen |
