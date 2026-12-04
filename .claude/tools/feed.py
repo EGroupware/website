@@ -104,7 +104,7 @@ def feed(lang):
         f"    <language>{k['language']}</language>",
         f"    <lastBuildDate>{items[0]['date']}</lastBuildDate>",
         "    <image>",
-        f"      <url>{BASE}/assets/img/og-image.jpg</url>",
+        f"      <url>{BASE}/assets/img/og-egroupware{'-en' if lang == 'en' else ''}.jpg</url>",
         f"      <title>{esc(k['title'])}</title>",
         f"      <link>{BASE}/{lang}/blog</link>",
         "    </image>",
