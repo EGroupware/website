@@ -2120,6 +2120,9 @@ main > .section.section--dark + .section:not(.section--dark):not(.section--tight
   .section > .wrap:has(> .section-head:not(.center)):not(:has(.table-wrap, .price)) .grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  /* Statusseite: Kopf ueber Legende und Meldungen spannen, sonst entsteht
+     unter der Legende eine Luecke in Hoehe des Kopfs */
+  .section > .wrap:has(> .status-legend) > .section-head { grid-row: 1 / span 2; }
 }
 
 /* ---- Farbakzente (D) ---- */
