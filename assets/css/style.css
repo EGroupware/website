@@ -2903,3 +2903,22 @@ main p.rss-link a[type] { display: inline-flex; align-items: center; gap: .45rem
 :root[data-theme="dark"] { --edition-cloud-bg: #14243a; }
 .card.card--edition-pro { background-color: var(--pro-col-bg); }
 .card.card--edition-cloud { background-color: var(--edition-cloud-bg); }
+
+/* -- Screenshot im Notebook-Rahmen fuer Seitenkoepfe ---- */
+/* Wie .post__figure--monitor, aber fuer .shot im Seitenkopf (z. B. Vergleich CE/EPL) */
+.shot--laptop { padding-inline: 5%; }
+.hero-shot .shot--laptop img, .shot--laptop img {
+  filter: none;
+  border: clamp(6px, 1vw, 10px) solid #1f2733; border-bottom-width: clamp(8px, 1.4vw, 14px);
+  border-radius: 12px 12px 2px 2px; background: #1f2733;
+}
+.shot--laptop::after {
+  content: ""; display: block; width: 112%; margin-left: -6%; height: clamp(.7rem, 1.6vw, 1rem);
+  background:
+    linear-gradient(#9aa3af, #9aa3af) center top / 16% 35% no-repeat,
+    linear-gradient(#d5dae1, #a7afba);
+  border-radius: 0 0 14px 14px / 0 0 100% 100%;
+  box-shadow: 0 10px 22px rgba(11, 49, 81, .18);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .shot--laptop img { border-color: #3d4a5c; background: #3d4a5c; } }
+:root[data-theme="dark"] .shot--laptop img { border-color: #3d4a5c; background: #3d4a5c; }

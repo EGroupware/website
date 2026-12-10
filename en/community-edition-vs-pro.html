@@ -22,8 +22,8 @@
   <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
   <link rel="alternate" type="application/rss+xml" title="EGroupware – News" href="https://www.egroupware.org/en/feed.xml">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="../assets/css/style.css?v=20261210" as="style">
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261210">
+  <link rel="preload" href="../assets/css/style.css?v=20261210b" as="style">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261210b">
   <script>
     (function(){try{var t=localStorage.getItem("egw-theme");
     var s=localStorage.getItem("egw-theme-sys"),c=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";if((t==="dark"||t==="light")&&s===c){document.documentElement.setAttribute("data-theme",t);}else if(t){localStorage.removeItem("egw-theme");localStorage.removeItem("egw-theme-sys");}}catch(e){}})();
@@ -126,8 +126,9 @@
     </div>
   </header>
   <main id="main">
-    <section class="page-hero">
-      <div class="wrap">
+    <section class="page-hero page-hero--split">
+      <div class="wrap page-hero__grid">
+        <div>
         <nav class="eyebrow" aria-label="Breadcrumb"><a href="pricing">Pricing</a></nav>
         <h1>Community Edition or PRO Edition?</h1>
         <p class="lead">Both editions share the same core: all applications, open interfaces and the AI features. The PRO Edition adds features for companies and public bodies and comes with preferred support from the vendor. Which edition fits depends on what you need – and you can switch at any time.</p>
@@ -136,6 +137,10 @@
           <a class="btn btn--ghost btn--lg" href="pricing">View pricing</a>
         </div>
         <ul class="trust-bar"><li><strong>One database</strong><span>Switch without migration</span></li><li><strong>Source code available</strong><span>In both editions</span></li><li><strong>Perpetual licence</strong><span>For the purchased PRO version</span></li><li><strong>Cloud included</strong><span>All PRO features</span></li></ul>
+        </div>
+        <div class="hero-shot">
+          <figure class="shot shot--laptop"><img src="../assets/img/screens/kalender-gruppe-26.webp" alt="Week view of the EGroupware calendar showing the appointments of a whole group, in a notebook frame" width="2000" height="1097" fetchpriority="high" decoding="async"></figure>
+        </div>
       </div>
     </section>
 
