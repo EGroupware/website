@@ -2886,3 +2886,20 @@ main > #was-ist-egroupware + .section > :is(.wrap, .wrap-narrow) { border-top: 0
 main p.rss-link a[type] { display: inline-flex; align-items: center; gap: .45rem; font-weight: 620; }
 .rss-link svg { width: 1.15rem; height: 1.15rem; flex: none; }
 .rss-link__hint { color: var(--text-muted); }
+
+/* -- Vergleich CE/EPL: PRO-Spalte leicht gruen ---- */
+/* Hebt die Spalte "PRO Edition & Cloud" dezent hervor (Kopf und Zellen) */
+:root { --pro-col-bg: #eef8f1; --pro-col-head: #dcf1e4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --pro-col-bg: #11241a; --pro-col-head: #163322; } }
+:root[data-theme="dark"] { --pro-col-bg: #11241a; --pro-col-head: #163322; }
+.compare.compare--neutral.compare--editions tbody td:last-child { background: var(--pro-col-bg) !important; }
+.compare.compare--neutral.compare--editions thead th:last-child { background: var(--pro-col-head) !important; }
+
+/* -- Vergleich CE/EPL: Editions-Karten unterschiedlich hinterlegt ---- */
+/* Community Edition bleibt grau (--card-bg), PRO Edition leicht gruen wie die PRO-Spalte
+   der Vergleichstabelle, Cloud leicht blau. Der blaue Hover-Rand von card--link bleibt. */
+:root { --edition-cloud-bg: #eaf3fc; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --edition-cloud-bg: #14243a; } }
+:root[data-theme="dark"] { --edition-cloud-bg: #14243a; }
+.card.card--edition-pro { background-color: var(--pro-col-bg); }
+.card.card--edition-cloud { background-color: var(--edition-cloud-bg); }
