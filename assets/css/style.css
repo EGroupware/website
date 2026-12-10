@@ -2922,3 +2922,8 @@ main p.rss-link a[type] { display: inline-flex; align-items: center; gap: .45rem
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .shot--laptop img { border-color: #3d4a5c; background: #3d4a5c; } }
 :root[data-theme="dark"] .shot--laptop img { border-color: #3d4a5c; background: #3d4a5c; }
+
+/* -- Freigestellte Handy-Screenshots im Seitenkopf ---- */
+/* Bild bringt eigene Geraeterahmen mit; Breite begrenzen, damit das quadratische Bild
+   nicht hoeher wird als der Text daneben (z. B. Vergleich CE/EPL) */
+.shot--phones { max-width: 27rem; margin-inline: auto; }
