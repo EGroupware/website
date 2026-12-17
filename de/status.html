@@ -158,10 +158,10 @@
             <h2 id="status-aktuell">Aktueller Status</h2>
           </div>
           <ul class="status-board__list" aria-labelledby="status-aktuell">
-              <li data-service="cloud"><span class="status-board__svc">EGroupware Cloud</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
-              <li data-service="mail"><span class="status-board__svc">E-&#8288;Mail-Dienste</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
-              <li data-service="chat"><span class="status-board__svc">Rocket.Chat</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
-              <li data-service="office"><span class="status-board__svc">Collabora Online</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
+              <li data-service="cloud"><span class="status-board__svc">EGroupware Cloud</span><span class="st-badge st-badge--warn">WARTUNG</span></li>
+              <li data-service="mail"><span class="status-board__svc">E-&#8288;Mail-Dienste</span><span class="st-badge st-badge--warn">WARTUNG</span></li>
+              <li data-service="chat"><span class="status-board__svc">Rocket.Chat</span><span class="st-badge st-badge--warn">WARTUNG</span></li>
+              <li data-service="office"><span class="status-board__svc">Collabora Online</span><span class="st-badge st-badge--warn">WARTUNG</span></li>
           </ul>
         </div>
         <p class="status-note">Sie bemerken eine Störung, die hier noch nicht aufgeführt ist? Melden Sie sich bitte bei unserem <a href="support">Support</a>.</p>
@@ -181,8 +181,15 @@
         </dl>
         <div class="status-history">
         <details class="status-year" open>
-          <summary><span>2026</span> <span class="status-year__count">25 Meldungen</span></summary>
+          <summary><span>2026</span> <span class="status-year__count">26 Meldungen</span></summary>
           <div class="status-year__list">
+            <article class="incident incident--update">
+              <header class="incident__head"><h3>Update zur Wartung, Donnerstag, 17. Dezember 2026, 22:00 Uhr: Tausch der Kubernetes-Umgebung läuft</h3><span class="st-badge st-badge--update">UPDATE</span></header>
+              <div class="incident__body">
+                <p>Seit 22:00 Uhr führt unser Hosting-Anbieter IONOS den angekündigten Tausch der Kubernetes-Umgebung durch. Während der Arbeiten kann es zu Störungen der EGroupware Cloud, der E-&#8288;Mail-Dienste, von Rocket.Chat und Collabora Online kommen.</p>
+                <p>Wir beobachten die Systeme laufend und melden uns hier, sobald die Arbeiten abgeschlossen sind.</p>
+              </div>
+            </article>
             <article class="incident incident--update">
               <header class="incident__head"><h3>Update zur Wartung, Dienstag, 15. Dezember 2026: IONOS kündigt Tausch für den 17. Dezember an</h3><span class="st-badge st-badge--update">UPDATE</span></header>
               <div class="incident__body">
