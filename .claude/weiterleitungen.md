@@ -24,6 +24,61 @@ Alle Adressen ohne `.html`, relativ zu `https://www.egroupware.org`.
   → `/en/noinstancefound`, sowie das Muster `/fr/*`, `/es/*`, `/it/*` → `/en/` (z. B. `/fr/` ist 404).
 - Dazu der Schrägstrich-Punkt direkt darunter (`/thank-you/`).
 
+**Abgleich mit dem Server (22.12.2026, nur gelesen, nichts geändert):** `weiterleitungen.conf` ist
+zuletzt am 19.11.2026 geändert; alles danach fehlt. In `wp-config-redirects.conf` zeigen `/EPL`,
+`/epl`, `/products` noch auf `/de/community-edition-vs-epl`. Für `/fr/*`, `/es/*`, `/it/*` und die
+beiden „Instanz nicht gefunden“-Seiten gibt es keine Regel. Alle Ziele unten existieren im Repo.
+
+Vorschlag zum Einspielen (bitte prüfen, dann `nginx -t` und reload):
+
+```nginx
+# --- weiterleitungen.conf: ergaenzen ---
+# Seiten umbenannt (04.12.2026)
+location = /de/caldav-synchronisierer   { return 301 /de/erweiterungen; }
+location = /en/caldav-synchronizer      { return 301 /en/extensions; }
+location = /de/community-edition-vs-epl { return 301 /de/community-edition-vs-pro; }
+location = /en/community-edition-vs-epl { return 301 /en/community-edition-vs-pro; }
+# Alte WordPress-Adressen (22.12.2026)
+location = /de/egroupware-ce-vs-epl     { return 301 /de/community-edition-vs-pro; }
+location = /en/egroupware-ce-vs-epl     { return 301 /en/community-edition-vs-pro; }
+location = /de/applications             { return 301 /de/funktionen; }
+location = /de/anwendungen              { return 301 /de/funktionen; }
+location = /de/application              { return 301 /de/funktionen; }
+location = /en/applications             { return 301 /en/features; }
+location = /en/application              { return 301 /en/features; }
+location = /application                 { return 301 /en/features; }
+location = /applications {
+        add_header Vary "Accept-Language" always;
+        include /etc/nginx/snippets/egw-website-headers.conf;   # wie bei "location = /"
+        if ($lang_prefix = de) { return 302 /de/funktionen; }
+        return 302 /en/features;
+}
+# Fruehere WPML-Sprachen (19.11.2026); Einzelregeln haben als exakte Treffer Vorrang
+location = /fr/instance-non-trouvee     { return 301 /en/noinstancefound; }
+location = /es/instancia-no-encontrada  { return 301 /en/noinstancefound; }
+location ~ ^/(fr|es|it)(/.*)?$          { return 301 /en/; }
+
+# --- wp-config-redirects.conf: Ziel direkt auf die neue Seite (Kette vermeiden) ---
+location = /EPL      { return 301 /de/community-edition-vs-pro; }
+location = /epl      { return 301 /de/community-edition-vs-pro; }
+location = /products { return 301 /de/community-edition-vs-pro; }
+
+# --- wp-migration-fixes.conf: Schraegstrich-Regel um Sprachwahl erweitern ---
+# (/thank-you/ von Digistore24 und alle anderen alten Adressen ohne Sprachkuerzel)
+location ~ ^(?<trimmed>/.+)/$ {
+        if (-f $document_root$trimmed.html)              { return 301 $trimmed; }
+        if (-f $document_root/$lang_prefix$trimmed.html) { return 302 /$lang_prefix$trimmed; }
+        if (-f $document_root/de$trimmed.html)           { return 302 /de$trimmed; }
+        if (-f $document_root/en$trimmed.html)           { return 302 /en$trimmed; }
+        try_files $uri $uri.html $uri/ =404;
+}
+```
+
+Hinweis zur letzten Regel: Bei den 302-Zielen fehlt `Vary: Accept-Language` (ein `add_header` im
+`if` würde die Kopfzeilen aus `egw-website-headers.conf` für diese Antwort ersetzen). Wenn das
+stört, stattdessen nur `return 302 $trimmed;` setzen, sobald `/de$trimmed.html` oder
+`/en$trimmed.html` existiert – dann übernimmt `@lang` die Sprachwahl im zweiten Schritt.
+
 ## Offen (22.12.2026): Adressen ohne Sprachkürzel mit Schrägstrich am Ende
 
 **Anlass:** Die Dankeseite nach einer Bestellung über Digistore24 meldet 404. Dort ist
