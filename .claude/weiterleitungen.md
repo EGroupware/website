@@ -212,18 +212,15 @@ Das sind keine der oben gelisteten Einzeladressen, sondern Muster.
     Marketing können das bei Bedarf auf Englisch ändern, falls das die falsche Standardsprache
     ist.**
 
-**Noch offen (Entscheidung bei Birgit/Marketing):**
+**Entschieden (Birgit, 22.12.2026):**
 
-- `/wp-content/uploads/…` → weiterhin 404. Die Bilder existieren nur noch auf www2 (altes
-  WordPress, passwortgeschützt). Zwei ältere Presseartikel verlinken noch dorthin. Optionen:
-  (a) so lassen (404), (b) die betroffenen Bilder einzeln kopieren/neu hochladen und gezielt
-  umleiten, oder (c) `/wp-content/uploads/` serverseitig auf www2 durchreichen (würde eine
-  Ausnahme vom Passwortschutz nur für diesen Pfad erfordern – echte Abwägung, keine reine
-  Konfigänderung). Die zwei AGB-PDF-Adressen (`/fileadmin/files/agb/...pdf`) sind davon nicht
-  mehr betroffen: Sie zeigen seit 22.12.2026 auf `/de/agb` bzw. `/en/terms`.
-- `/smallpart-video-supported-learning-and-teaching/` (aus `wp-config.php`, Tabelle unten):
-  keine erkennbare 1:1-Nachfolgeseite auf der neuen Seite gefunden. Bleibt vorerst 404 – wenn
-  Birgit/Marketing eine passende Zielseite nennt, kann die Weiterleitung ergänzt werden.
+- `/wp-content/uploads/…` → **bleibt 404** (Option a). Es gibt kein sinnvolles Ziel für einzelne
+  alte Bilder; eigene Seiten verweisen nicht mehr darauf (geprüft 22.12.2026, die einzigen
+  Treffer sind Links auf ein PDF der OSB Alliance auf deren Website). Die zwei AGB-PDF-Adressen
+  (`/fileadmin/files/agb/...pdf`) zeigen seit 22.12.2026 auf `/de/agb` bzw. `/en/terms`.
+- `/smallpart-video-supported-learning-and-teaching/` (mit und ohne Schrägstrich) und
+  `/video-supported-learning` → 301 auf `/vidoteach` (smallPART heißt jetzt VIDOTEACH); dort
+  wählt die Sprachregel `/de/vidoteach` bzw. `/en/vidoteach`. Eingerichtet am 22.12.2026.
 
 ## Weitere Weiterleitungen aus wp-config.php der alten WordPress-Seite (gefunden 19.11.2026)
 
@@ -254,7 +251,7 @@ Domains).
 | `/etemplate2.0.rng` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.0.rng`, master) | s.o. | eingerichtet am 19.11.2026 |
 | `/etemplate2.dtd` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.dtd`, master) | s.o. | eingerichtet am 19.11.2026 |
 | `/etemplate2.rng` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.rng`, master) | s.o. | eingerichtet am 19.11.2026 |
-| `/smallpart-video-supported-learning-and-teaching/` | `/video-supported-learning` | altes Ziel existiert nicht mehr, keine passende Nachfolgeseite gefunden | offen, siehe offener Punkt oben |
+| `/smallpart-video-supported-learning-and-teaching/` | `/vidoteach` (Sprachwahl per `@lang`) | smallPART heißt jetzt VIDOTEACH (Entscheidung Birgit) | eingerichtet am 22.12.2026 |
 
 Nginx-Snippet: `/etc/nginx/snippets/wp-config-redirects.conf`, eingebunden direkt nach
 `wp-migration-fixes.conf` auf www.egroupware.org und staging.egroupware.org.
