@@ -14,7 +14,8 @@ Alle Adressen ohne `.html`, relativ zu `https://www.egroupware.org`.
 
 - **Umbenennungen vom 04.12.2026** (Tabelle „Seiten umbenannt“): `/de/caldav-synchronisierer`,
   `/en/caldav-synchronizer`, `/de/community-edition-vs-epl`, `/en/community-edition-vs-epl`.
-- **Neu 22.12.2026:** `/de/egroupware-ce-vs-epl`, `/en/egroupware-ce-vs-epl` → `…/community-edition-vs-pro`.
+- **Neu 22.12.2026:** `/de/egroupware-ce-vs-epl`, `/en/egroupware-ce-vs-epl` → `…/community-edition-vs-pro`;
+  `/applications`, `/en/applications`, `/de/applications`, `/de/anwendungen` → `/en/features` bzw. `/de/funktionen`.
 - **Weiterleitungskette kaputt:** `/EPL`, `/epl` und `/products` (eingerichtet 19.11.2026) zeigen
   auf `/de/community-edition-vs-epl` – das ist seit der Umbenennung 404. Bitte direkt auf
   `/de/community-edition-vs-pro` umstellen.
@@ -331,3 +332,6 @@ Alte WPML-Übersetzungen (ES, IT, FR, teils DE) und leere Beiträge, die unter `
 | `/en/community-edition-vs-epl` | `/en/community-edition-vs-pro` | “EPL” renamed to “PRO” | 04.12.2026 | – | offen |
 | `/de/egroupware-ce-vs-epl` | `/de/community-edition-vs-pro` | Alte WordPress-Adresse des Vergleichs CE/EPL (Lesezeichen Birgit) | 22.12.2026 | – | offen |
 | `/en/egroupware-ce-vs-epl` | `/en/community-edition-vs-pro` | Old WordPress address of the CE/EPL comparison | 22.12.2026 | – | offen |
+| `/en/applications` | `/en/features` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | offen |
+| `/de/applications`, `/de/anwendungen` | `/de/funktionen` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | offen |
+| `/applications` | `/de/funktionen` bzw. `/en/features` nach Browsersprache (302, wie Sprachregel) | Ohne Sprachkürzel; die Sprachregel greift nicht, weil DE und EN andere Namen haben | 22.12.2026 | – | offen |
