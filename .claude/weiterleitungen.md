@@ -219,8 +219,8 @@ Das sind keine der oben gelisteten Einzeladressen, sondern Muster.
   (a) so lassen (404), (b) die betroffenen Bilder einzeln kopieren/neu hochladen und gezielt
   umleiten, oder (c) `/wp-content/uploads/` serverseitig auf www2 durchreichen (würde eine
   Ausnahme vom Passwortschutz nur für diesen Pfad erfordern – echte Abwägung, keine reine
-  Konfigänderung). Betrifft auch die zwei PDF-Weiterleitungen in der Tabelle unten
-  (`/fileadmin/files/agb/...pdf`), deren Ziel ebenfalls unter `/wp-content/uploads/` liegt.
+  Konfigänderung). Die zwei AGB-PDF-Adressen (`/fileadmin/files/agb/...pdf`) sind davon nicht
+  mehr betroffen: Sie zeigen seit 22.12.2026 auf `/de/agb` bzw. `/en/terms`.
 - `/smallpart-video-supported-learning-and-teaching/` (aus `wp-config.php`, Tabelle unten):
   keine erkennbare 1:1-Nachfolgeseite auf der neuen Seite gefunden. Bleibt vorerst 404 – wenn
   Birgit/Marketing eine passende Zielseite nennt, kann die Weiterleitung ergänzt werden.
@@ -248,8 +248,8 @@ Domains).
 | `/start/rss.xml` | `/feed` | läuft in die bestehende `/feed`-Regel (→ `/de/feed.xml`) | eingerichtet am 19.11.2026 |
 | `/index.php?module=news_admin&cat_id=95,200` | `/feed` | alte TYPO3-Adresse, läuft in die bestehende `/feed`-Regel | eingerichtet am 19.11.2026 |
 | `/index.php?module=news_admin&cat_id=3,200` | `/feed` | alte TYPO3-Adresse, läuft in die bestehende `/feed`-Regel | eingerichtet am 19.11.2026 |
-| `/fileadmin/files/agb/EGroupware-Geschaeftsbedingungen.pdf` | `/wp-content/uploads/2016/10/EGroupware_terms_and_conditions.pdf` | Ziel liegt unter `/wp-content/uploads/`, siehe offener Punkt oben | offen |
-| `/fileadmin/files/agb/EGroupware-terms-and-conditions.pdf` | `/wp-content/uploads/2016/10/EGroupware_terms_and_conditions.pdf` | s.o. | offen |
+| `/fileadmin/files/agb/EGroupware-Geschaeftsbedingungen.pdf` | `/de/agb` | Altes Ziel unter `/wp-content/uploads/` existiert nicht mehr; auf die aktuelle AGB-Seite (Entscheidung Birgit) | eingerichtet am 22.12.2026 |
+| `/fileadmin/files/agb/EGroupware-terms-and-conditions.pdf` | `/en/terms` | s.o. | eingerichtet am 22.12.2026 |
 | `/etemplate2.0.dtd` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.0.dtd`, master) | unverändert (externes Ziel); evtl. noch von alten EGroupware-Installationen als Schema-URL referenziert | eingerichtet am 19.11.2026 |
 | `/etemplate2.0.rng` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.0.rng`, master) | s.o. | eingerichtet am 19.11.2026 |
 | `/etemplate2.dtd` | GitHub-Rohdatei (`doc/etemplate2/etemplate2.dtd`, master) | s.o. | eingerichtet am 19.11.2026 |
