@@ -10,7 +10,7 @@ Status: *offen* → *eingerichtet am …* (dann kann die HTML-Weiterleitung weg)
 
 Alle Adressen ohne `.html`, relativ zu `https://www.egroupware.org`.
 
-## Stand 22.12.2026: diese Einträge sind noch nicht eingerichtet (alle live geprüft, 404)
+## Eingerichtet am 22.12.2026 (vorher alle live 404, danach live geprüft)
 
 - **Umbenennungen vom 04.12.2026** (Tabelle „Seiten umbenannt“): `/de/caldav-synchronisierer`,
   `/en/caldav-synchronizer`, `/de/community-edition-vs-epl`, `/en/community-edition-vs-epl`.
@@ -29,7 +29,7 @@ zuletzt am 19.11.2026 geändert; alles danach fehlt. In `wp-config-redirects.con
 `/epl`, `/products` noch auf `/de/community-edition-vs-epl`. Für `/fr/*`, `/es/*`, `/it/*` und die
 beiden „Instanz nicht gefunden“-Seiten gibt es keine Regel. Alle Ziele unten existieren im Repo.
 
-Vorschlag zum Einspielen (bitte prüfen, dann `nginx -t` und reload):
+So eingespielt am 22.12.2026 (Sicherungen: `*.bak-20261222-redirects` in `/etc/nginx/snippets/`; `nginx -t` ok, reload, alle Adressen und Bestandsseiten live geprüft):
 
 ```nginx
 # --- weiterleitungen.conf: ergaenzen ---
@@ -79,7 +79,7 @@ Hinweis zur letzten Regel: Bei den 302-Zielen fehlt `Vary: Accept-Language` (ein
 stört, stattdessen nur `return 302 $trimmed;` setzen, sobald `/de$trimmed.html` oder
 `/en$trimmed.html` existiert – dann übernimmt `@lang` die Sprachwahl im zweiten Schritt.
 
-## Offen (22.12.2026): Adressen ohne Sprachkürzel mit Schrägstrich am Ende
+## Eingerichtet (22.12.2026): Adressen ohne Sprachkürzel mit Schrägstrich am Ende
 
 **Anlass:** Die Dankeseite nach einer Bestellung über Digistore24 meldet 404. Dort ist
 vermutlich noch die alte WordPress-Adresse `/thank-you/` (mit Schrägstrich) eingetragen.
@@ -275,9 +275,9 @@ Nginx-Snippet: `/etc/nginx/snippets/wp-config-redirects.conf`, eingebunden direk
 | `/en/egroupware-26` | `/en/whats-new` | Release-Seite verallgemeinert | 09.11.2026 | – | eingerichtet am 19.11.2026 |
 | `/en/privacy-policy` | `/en/privacy` | Alte Adresse der Datenschutzerklärung (WordPress), wird z. B. bei meetergo verlinkt | 10.11.2026 | – | eingerichtet am 19.11.2026 |
 | `/de/vorschau-design-*` (original, a–e) | `/de/` | Design-Vorschauseiten entfernt (waren noindex, nur einen Tag auf main) | 18.11.2026 | – | eingerichtet am 19.11.2026 |
-| `/fr/instance-non-trouvee` | `/en/noinstancefound` | „Instanz nicht gefunden“-Seite (Ziel der Cloud-Weiterleitung) nur noch DE/EN; andere Sprachen → Englisch | 19.11.2026 | – | offen |
-| `/es/instancia-no-encontrada` | `/en/noinstancefound` | „Instanz nicht gefunden“-Seite (Ziel der Cloud-Weiterleitung) nur noch DE/EN; andere Sprachen → Englisch | 19.11.2026 | – | offen |
-| `/fr/*`, `/es/*`, `/it/*` (alle übrigen Adressen) | `/en/` | Website nur noch DE/EN, frühere WPML-Sprachen werden auf Englisch geleitet (Entscheidung Birgit 19.11.2026). Die beiden Einzelregeln darüber haben Vorrang. | 19.11.2026 | – | offen |
+| `/fr/instance-non-trouvee` | `/en/noinstancefound` | „Instanz nicht gefunden“-Seite (Ziel der Cloud-Weiterleitung) nur noch DE/EN; andere Sprachen → Englisch | 19.11.2026 | – | eingerichtet am 22.12.2026 |
+| `/es/instancia-no-encontrada` | `/en/noinstancefound` | „Instanz nicht gefunden“-Seite (Ziel der Cloud-Weiterleitung) nur noch DE/EN; andere Sprachen → Englisch | 19.11.2026 | – | eingerichtet am 22.12.2026 |
+| `/fr/*`, `/es/*`, `/it/*` (alle übrigen Adressen) | `/en/` | Website nur noch DE/EN, frühere WPML-Sprachen werden auf Englisch geleitet (Entscheidung Birgit 19.11.2026). Die beiden Einzelregeln darüber haben Vorrang. | 19.11.2026 | – | eingerichtet am 22.12.2026 |
 
 ## Kundenstimmen umbenannt
 
@@ -382,14 +382,14 @@ Alte WPML-Übersetzungen (ES, IT, FR, teils DE) und leere Beiträge, die unter `
 
 | Alte Adresse | Neue Adresse | Grund | Seit | Übergang | Status |
 |---|---|---|---|---|---|
-| `/de/caldav-synchronisierer` | `/de/erweiterungen` | Seite in „Erweiterungen“ umbenannt (Wunsch Eva) | 04.12.2026 | – | offen |
-| `/en/caldav-synchronizer` | `/en/extensions` | Page renamed to “Extensions” | 04.12.2026 | – | offen |
-| `/de/community-edition-vs-epl` | `/de/community-edition-vs-pro` | „EPL“ heißt jetzt „PRO“ (Wunsch Eva) | 04.12.2026 | – | offen |
-| `/en/community-edition-vs-epl` | `/en/community-edition-vs-pro` | “EPL” renamed to “PRO” | 04.12.2026 | – | offen |
-| `/de/egroupware-ce-vs-epl` | `/de/community-edition-vs-pro` | Alte WordPress-Adresse des Vergleichs CE/EPL (Lesezeichen Birgit) | 22.12.2026 | – | offen |
-| `/en/egroupware-ce-vs-epl` | `/en/community-edition-vs-pro` | Old WordPress address of the CE/EPL comparison | 22.12.2026 | – | offen |
-| `/en/applications` | `/en/features` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | offen |
-| `/de/applications`, `/de/anwendungen` | `/de/funktionen` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | offen |
-| `/application`, `/en/application` | `/en/features` | Einzahl, Hinweis Stefan U. | 22.12.2026 | – | offen |
-| `/de/application` | `/de/funktionen` | Einzahl | 22.12.2026 | – | offen |
-| `/applications` | `/de/funktionen` bzw. `/en/features` nach Browsersprache (302, wie Sprachregel) | Ohne Sprachkürzel; die Sprachregel greift nicht, weil DE und EN andere Namen haben | 22.12.2026 | – | offen |
+| `/de/caldav-synchronisierer` | `/de/erweiterungen` | Seite in „Erweiterungen“ umbenannt (Wunsch Eva) | 04.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/en/caldav-synchronizer` | `/en/extensions` | Page renamed to “Extensions” | 04.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/de/community-edition-vs-epl` | `/de/community-edition-vs-pro` | „EPL“ heißt jetzt „PRO“ (Wunsch Eva) | 04.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/en/community-edition-vs-epl` | `/en/community-edition-vs-pro` | “EPL” renamed to “PRO” | 04.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/de/egroupware-ce-vs-epl` | `/de/community-edition-vs-pro` | Alte WordPress-Adresse des Vergleichs CE/EPL (Lesezeichen Birgit) | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/en/egroupware-ce-vs-epl` | `/en/community-edition-vs-pro` | Old WordPress address of the CE/EPL comparison | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/en/applications` | `/en/features` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/de/applications`, `/de/anwendungen` | `/de/funktionen` | Alte Adresse der Anwendungsübersicht | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/application`, `/en/application` | `/en/features` | Einzahl, Hinweis Stefan U. | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/de/application` | `/de/funktionen` | Einzahl | 22.12.2026 | – | eingerichtet am 22.12.2026 |
+| `/applications` | `/de/funktionen` bzw. `/en/features` nach Browsersprache (302, wie Sprachregel) | Ohne Sprachkürzel; die Sprachregel greift nicht, weil DE und EN andere Namen haben | 22.12.2026 | – | eingerichtet am 22.12.2026 |
