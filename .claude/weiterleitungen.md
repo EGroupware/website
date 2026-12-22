@@ -10,6 +10,34 @@ Status: *offen* → *eingerichtet am …* (dann kann die HTML-Weiterleitung weg)
 
 Alle Adressen ohne `.html`, relativ zu `https://www.egroupware.org`.
 
+## Offen (22.12.2026): Adressen ohne Sprachkürzel mit Schrägstrich am Ende
+
+**Anlass:** Die Dankeseite nach einer Bestellung über Digistore24 meldet 404. Dort ist
+vermutlich noch die alte WordPress-Adresse `/thank-you/` (mit Schrägstrich) eingetragen.
+
+**Geprüft 22.12.2026:**
+
+| Adresse | Ergebnis |
+|---|---|
+| `/thank-you` | 302 auf `/en/thank-you` bzw. `/de/thank-you` (Sprachregel, siehe unten) |
+| `/thank-you/` | **404** |
+| `/thank-you/?order_id=…` | **404** |
+| `/de/thank-you/`, `/en/thank-you/` | 301 auf die Adresse ohne Schrägstrich, funktioniert |
+
+Die Schrägstrich-Regel greift nur, wenn es die Datei ohne Schrägstrich gibt; im Hauptordner gibt es
+keine `thank-you.html`. Die Sprachregel (`@lang`) wird für `/thank-you/` nicht erreicht.
+
+**Wunsch:** Die Sprachregel auch für Adressen mit Schrägstrich am Ende anwenden, also
+`/xyz/` → wie `/xyz` behandeln (302 auf `/de/xyz` bzw. `/en/xyz` nach Browsersprache), sofern es
+kein echter Ordner ist. Damit funktionieren alle alten WordPress-Adressen ohne Sprachkürzel, nicht
+nur `/thank-you/`. Mindestens aber: `/thank-you/` → `/en/thank-you` (bzw. nach Browsersprache).
+Query-Parameter von Digistore24 werden auf der Dankeseite nicht ausgewertet und dürfen wegfallen.
+
+Zusätzlich wird in Digistore24 die Dankeseite direkt auf `/de/thank-you` bzw. `/en/thank-you`
+umgestellt.
+
+Status: offen
+
 ## Eingerichtet (25.11.2026): Adressen ohne Sprachkürzel nach Browsersprache weiterleiten
 
 **Wunsch Birgit:** Auf der alten WordPress-Seite ging z. B. `www.egroupware.org/status` ohne `de/`
