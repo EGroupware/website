@@ -158,7 +158,7 @@
             <h2 id="status-aktuell">Aktueller Status</h2>
           </div>
           <ul class="status-board__list" aria-labelledby="status-aktuell">
-              <li data-service="cloud"><span class="status-board__svc">EGroupware Cloud</span><span class="st-badge st-badge--warn">EINGESCHRÄNKT</span></li>
+              <li data-service="cloud"><span class="status-board__svc">EGroupware Cloud</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
               <li data-service="mail"><span class="status-board__svc">E-&#8288;Mail-Dienste</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
               <li data-service="chat"><span class="status-board__svc">Rocket.Chat</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
               <li data-service="office"><span class="status-board__svc">Collabora Online</span><span class="st-badge st-badge--ok">IN BETRIEB</span></li>
@@ -181,8 +181,14 @@
         </dl>
         <div class="status-history">
         <details class="status-year" open>
-          <summary><span>2026</span> <span class="status-year__count">31 Meldungen</span></summary>
+          <summary><span>2026</span> <span class="status-year__count">32 Meldungen</span></summary>
           <div class="status-year__list">
+            <article class="incident incident--update">
+              <header class="incident__head"><h3>Update zur Störung, Mittwoch, 30. Dezember 2026, 13:15 Uhr: Ursache behoben</h3><span class="st-badge st-badge--update">UPDATE</span></header>
+              <div class="incident__body">
+                <p>Ursache war eine gestörte Verbindung zu einem Datenbank-Server, der noch beim bisherigen Hosting-Anbieter lief. Wir haben ihn außer Betrieb genommen. Die EGroupware Cloud läuft wieder voll&shy;ständig auf der neuen Infrastruktur bei ScaleUp in Deutsch&shy;land. Es sind keine Daten verloren gegangen.</p>
+              </div>
+            </article>
             <article class="incident incident--stoerung">
               <header class="incident__head"><h3>EGroupware Cloud: Mittwoch, 30. Dezember 2026, ab ca. 13:00 Uhr</h3><span class="st-badge st-badge--stoerung">STÖRUNG</span></header>
               <div class="incident__body">
